@@ -1,0 +1,11 @@
+{
+  "totalRequests": 223,
+  "totalInputTokens": 2030490,
+  "totalOutputTokens": 79589,
+  "totalCachedTokens": 0,
+  "costs": {
+    "input": 2.5381125000000013,
+    "output": 0.39794499999999994,
+    "caching": 0
+  }
+}
